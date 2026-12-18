@@ -1,0 +1,6 @@
+{
+  "name": "Sambandh Setu — Android Views Prototype & Code Kit",
+  "description": "Interactive 3-screen Kotlin + XML mobile prototype and ready-to-paste Android Studio source code for Sambandh Setu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
